@@ -1,0 +1,10 @@
+# Compiled C++ files
+*.o
+*.out
+*.exe
+
+# macOS files
+.DS_Store
+
+# Temporary files
+tempCodeRunnerFile.cpp
